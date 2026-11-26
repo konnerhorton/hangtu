@@ -6,7 +6,9 @@ s_u if its source is in hand, and **P20**. Then the rest of wave 5 (M23 d, M25, 
 Last checkpoint: 4, after M19 (c2), 2026-11-24, 6791dcc.
 
 ## In progress
-- None.
+- M23 (c): draft intent committed on `m23c-modulus-selection`; its "Open for the intent review" list is not
+  reviewed yet. Paused for `reliability-guards`. First step on return: review that list with the user, record the
+  decisions, and amend the intent in a new commit (Opus).
 
 ## Open
 Each milestone names its wave (SPEC §1.3). A unit's close-out records its status here; a finished milestone
