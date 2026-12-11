@@ -7,7 +7,8 @@ Last checkpoint: 4, after M19 (c2), 2026-11-24, 6791dcc.
 
 ## In progress
 - Tutorial unit (the rest of TODO #66): an AGS file to a parameter set, as site pages and `examples/`, then a
-  marimo copy. Not started; its CSV examples use `system=` from units-system.
+  marimo copy. Intent drafted on `tutorial`, with three decisions from the 2026-11-28 review; its five "Open for
+  the intent review" items aren't decided yet. First step: decide them with the user and amend the intent.
 - M23 (c): paused on `m23c-modulus-selection`; its draft intent's "Open for the intent review" list is not
   reviewed yet. First step: review that list with the user, record the decisions, and amend the intent (Opus).
 
